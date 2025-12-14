@@ -28,6 +28,43 @@
         border: 5px solid black;
         border-radius: 50%;
        }
+       @media screen and (max-width: 768px) {
+           h1 {
+               font-size: 40px; /* Уменьшаем размер шрифта */
+               line-height: 1.2;
+               padding: 0 10px; /* Добавляем отступы по бокам */
+           }
+           
+           main {
+               gap: 15px;
+               padding: 15px;
+           }
+           
+           main img {
+               margin-left: auto;
+               margin-right: auto;
+               width: 80%; /* Уменьшаем ширину изображения */
+               max-width: 300px; /* Ограничиваем максимальную ширину */
+               border-width: 3px; /* Уменьшаем толщину рамки */
+           }
+       }
+
+       /* Дополнительный медиа-запрос для очень маленьких экранов (ширина до 480px) */
+       @media screen and (max-width: 480px) {
+           h1 {
+               font-size: 32px; /* Еще больше уменьшаем шрифт */
+           }
+           
+           main {
+               gap: 10px;
+               padding: 10px;
+           }
+           
+           main img {
+               width: 90%; /* Еще больше уменьшаем изображение */
+           }
+       }
+
     </style>
 </head>
 <body>
